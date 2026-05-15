@@ -1,0 +1,55 @@
+{
+  "projectType": "general",
+  "projectName": "Lógica Aplicada",
+  "projectDescription": "A community-driven collection of real-world programming projects by MoureDev for practicing applied logic and learning to implement common application features.",
+  "theme": "almond",
+  "primaryColor": "#ffffff",
+  "lightColor": null,
+  "darkColor": null,
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Guía",
+        "groups": [
+          {
+            "group": "Introducción",
+            "pages": [
+              "introduccion",
+              "como-participar"
+            ]
+          },
+          {
+            "group": "Proyectos",
+            "pages": [
+              "proyectos/resumen",
+              "proyectos/01-pasarela-de-pago-stripe"
+            ]
+          },
+          {
+            "group": "Comunidad",
+            "pages": [
+              "comunidad/contribuir",
+              "comunidad/recursos"
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Real-world programming projects for practicing applied logic",
+    "Community contributions in any programming language",
+    "Video tutorials for each project",
+    "Step-by-step Stripe payment gateway integration",
+    "Git/GitHub workflow for participation",
+    "Projects covering common app functionality across 135+ currencies"
+  ],
+  "publicApiSurface": [
+    "create_user(name, email) -> str",
+    "create_payment_method() -> str",
+    "add_payment_method_to_user(client_id, payment_method_id)",
+    "get_product() -> str",
+    "get_product_price(product_id) -> (price_id, amount, currency)",
+    "create_payment(client_id, payment_method_id, product_id, amount, currency)"
+  ]
+}

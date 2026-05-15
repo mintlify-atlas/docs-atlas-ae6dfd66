@@ -1,0 +1,97 @@
+---
+title: "Cómo participar y contribuir en Lógica Aplicada de MoureDev"
+description: "Aprende a hacer fork del repositorio, implementar un proyecto en tu lenguaje favorito y enviar tu pull request para contribuir a la comunidad MoureDev."
+---
+
+Participar en Lógica Aplicada es abierto a cualquier persona de la comunidad. El flujo de contribución se basa en el modelo estándar de fork y pull request de GitHub: haces tu propia copia del repositorio principal, implementas el proyecto en el lenguaje que prefieras dentro de tu repositorio personal, y luego envías una pull request al repositorio principal modificando únicamente el README del proyecto para añadir tu enlace. Así, todo el código vive en tu cuenta y el repositorio central solo recoge los enlaces a las contribuciones de la comunidad.
+
+<Note>
+  Solo se modifica el README del proyecto en el repositorio principal. Tu código de implementación debe estar en un repositorio propio — nunca se sube código directamente al repositorio de MoureDev.
+</Note>
+
+## Guía paso a paso
+
+<Steps>
+  <Step title="Haz un fork del repositorio">
+    Visita el repositorio principal en GitHub y haz clic en **Fork** para crear tu propia copia:
+
+    ```
+    https://github.com/mouredev/logica-aplicada/fork
+    ```
+  </Step>
+  <Step title="Clona tu fork en local">
+    Clona el repositorio forkeado a tu máquina local:
+
+    ```bash
+    git clone [TU-REPOSITORIO]
+    ```
+
+    Sustituye `[TU-REPOSITORIO]` por la URL de tu fork.
+  </Step>
+  <Step title="(Opcional) Crea una rama para tu contribución">
+    Si prefieres trabajar en una rama separada, créala y desplázate a ella:
+
+    ```bash
+    git checkout -b [EL-NOMBRE-DE-TU-RAMA]
+    ```
+  </Step>
+  <Step title="Modifica el README del proyecto en el que participas">
+    Abre el `README.md` del proyecto correspondiente (por ejemplo, `Proyectos/01 - Pasarela de pago con Stripe/README.md`) y añade tu entrada en la sección **Proyectos de la comunidad** con:
+
+    - El nombre del lenguaje de programación principal utilizado.
+    - Tu nombre de usuario de GitHub.
+    - El enlace al repositorio donde está tu implementación.
+
+    <Tip>
+      Consulta el README del proyecto para ver la plantilla de participación con un ejemplo ya rellenado. Sigue exactamente ese formato para que tu pull request sea aceptada sin cambios.
+    </Tip>
+  </Step>
+  <Step title="Añade el README modificado al stage">
+    Prepara el fichero modificado para el commit:
+
+    ```bash
+    git add [RUTA-AL-README-DEL-PROYECTO]
+    ```
+  </Step>
+  <Step title="Haz commit con el mensaje correcto">
+    Crea el commit usando el formato de mensaje establecido:
+
+    ```bash
+    git commit -m "#[NÚMERO-RETO] - [LENGUAJE-UTILIZADO]"
+    ```
+
+    Por ejemplo, para el proyecto #1 en TypeScript:
+
+    ```bash
+    git commit -m "#1 - TypeScript"
+    ```
+  </Step>
+  <Step title="Haz push a tu repositorio">
+    Sube los cambios a tu fork en GitHub:
+
+    ```bash
+    git push [EL-NOMBRE-DE-TU-RAMA]
+    ```
+
+    Si trabajas directamente en `main`, usa `git push main`.
+  </Step>
+  <Step title="Abre un pull request en el repositorio principal">
+    Ve al repositorio principal de Lógica Aplicada en GitHub, navega a tu rama y pulsa **Pull Request**:
+
+    ```
+    https://github.com/mouredev/logica-aplicada
+    ```
+
+    Consulta la [documentación oficial de GitHub](https://docs.github.com/es/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/creating-a-pull-request) si necesitas ayuda con este paso.
+  </Step>
+  <Step title="Pulsa Contribute">
+    En la interfaz de GitHub verás el botón **Contribute** — haz clic en él para iniciar el proceso de creación del pull request.
+  </Step>
+  <Step title="Pulsa Create Pull Request y rellena la plantilla">
+    Haz clic en **Create Pull Request** y completa la plantilla que aparece con la información requerida. Si el proceso es correcto, tu contribución será añadida al repositorio. En caso contrario, se te notificarán los cambios necesarios o los motivos del rechazo.
+  </Step>
+</Steps>
+
+<Warning>
+  Tu implementación del proyecto debe residir en un repositorio propio de tu cuenta de GitHub. Nunca hagas push de código al repositorio principal de Lógica Aplicada — solo se aceptan pull requests que modifiquen el README con el enlace a tu repositorio personal.
+</Warning>
